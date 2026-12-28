@@ -1,7 +1,7 @@
 # Home DNS Adblock — AdGuard DNS 全量（精确 + 上游）/ full list
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: c9ca5ab9787da6a6
-# 规则条数: 1018 = 精确 75 + 上游 948（去重后）
+# 规则指纹: 69ffb82f463ac81c
+# 规则条数: 1042 = 精确 86 + 上游 961（去重后）
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 这是给「只想订阅一条」的人用的全量列表。
@@ -43,6 +43,7 @@
 ||ad.jia.360.cn^
 ||ad.life.360.cn^
 ||ad.maoyan.com^
+||ad.nbxskeji.com^
 ||ad.partner.gifshow.com^
 ||ad.player.baidu.com^
 ||ad.qingting.fm^
@@ -275,6 +276,7 @@
 ||auction.unityads.unity3d.com^
 ||audid-api.taobao.com^
 ||audid.umeng.com^
+||aweme.snssdk.com^
 ||b1-data.ads.heytapmobi.com^
 ||badjs.weixinbridge.com^
 ||baichuan-sdk.alicdn.com^
@@ -307,10 +309,12 @@
 ||c.bidtoolads.com^
 ||c.etoolads.cn^
 ||c.evidon.com^
+||c.gdt.qq.com^
 ||c.gj.qq.com^
 ||c.kuaiduizuoye.com^
 ||c.sayhi.360.cn^
 ||c2.gdt.qq.com^
+||c3.gdt.qq.com^
 ||canvas-cdn.gdt.qq.com^
 ||catalog.fjwhcbsh.com^
 ||cbjs.baidu.com^
@@ -353,6 +357,7 @@
 ||config.chsmarttv.com^
 ||config.inmobi.com^
 ||config.unityads.unity3d.com^
+||content-open.douyin.com^
 ||cpc-service-square.aiclk.com^
 ||cpro.baidustatic.com^
 ||crash2.zhihu.com^
@@ -409,6 +414,7 @@
 ||fancyapi.com^
 ||fclog.baidu.com^
 ||feed-image.baidu.com^
+||feedback-c.zijieapi.com^
 ||file.daihuo.qq.com^
 ||firebaselogging-pa.googleapis.com^
 ||flurry.com^
@@ -473,6 +479,7 @@
 ||hybrid.miniapp.taobao.com^
 ||hye.comp.360os.com^
 ||hyt.comp.360os.com^
+||i-lq.snssdk.com^
 ||i.l-new.inmobicdn.net^
 ||i.l.inmobicdn.net^
 ||iad.g.163.com^
@@ -484,6 +491,7 @@
 ||image-ad.sm.cn^
 ||image.hpplay.cn^
 ||images.outbrainimg.com^
+||imapi-oth.zijieapi.com^
 ||imdns.hpplay.cn^
 ||img-c.heytapimage.com^
 ||img-x.jd.com^
@@ -526,6 +534,8 @@
 ||launcher.smart-tv.cn^
 ||launcherimg.smart-tv.cn^
 ||lf-event-manager.oceanengine.com^
+||lf-normal-gr-sourcecdn.bytegecko.com^
+||lf-sourcecdn-tos.bytegecko.com^
 ||lf3-ad-union-sdk.pglstatp-toutiao.com^
 ||lf6-ad-union-sdk.pglstatp-toutiao.com^
 ||lftxali.fancyapi.com^
@@ -592,6 +602,7 @@
 ||m.atm.youku.com^
 ||m.shenshiads.com^
 ||m1.ad.10010.com^
+||ma.zijieapi.com^
 ||mapi.m.jd.com^
 ||masdkv6.3g.qq.com^
 ||mazu.m.qq.com^
@@ -625,6 +636,7 @@
 ||mobilead.kuwo.cn^
 ||mobilelog.kugou.com^
 ||mobilelog.upqzfile.com^
+||mon.toutiaocloud.com^
 ||mon11-misc-hl.fqnovel.com^
 ||mon11-misc-lf.fqnovel.com^
 ||mon3-misc-lf.fqnovel.com^
@@ -731,6 +743,7 @@
 ||recmd-cmp.hismarttv.com^
 ||recommend-drcn.hms.dbankcloud.cn^
 ||report.dxunion.cn^
+||report.shunchangzhixing.com^
 ||report.tencentmusic.com^
 ||report.tv.kohesport.qq.com^
 ||res.hubcloud.com.cn^
@@ -766,6 +779,7 @@
 ||saxysec.com^
 ||scs.openspeech.cn^
 ||sdk-ab-config.qquanquan.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-cache.video.ptqy.gitv.tv^
 ||sdk-track.66mobi.com^
 ||sdk.1rtb.net^
@@ -789,6 +803,7 @@
 ||sdkconfig.ad.xiaomi.com^
 ||sdkconfig.play.aiseet.atianqi.com^
 ||sdkconfig.video.qq.com^
+||sdkg.fancyapi.com^
 ||sdklog.zhangyuyidong.cn^
 ||sdkoptedge.chinanetcenter.com^
 ||sdkreport.e.qq.com^
@@ -802,6 +817,7 @@
 ||sf16-static.i18n-pglstatp.com^
 ||sf3-fe-tos.pglstatp-toutiao.com^
 ||sf3-ttcdn-tos.pstatp.com^
+||sf6-fe-tos.pglstatp-toutiao.com^
 ||shihuo-new.log.shihuocdn.cn^
 ||shihuo.log.shihuocdn.cn^
 ||shouji.sogou.com^
@@ -823,6 +839,7 @@
 ||stat.y.qq.com^
 ||static-s.iqiyi.com^
 ||static.ads-twitter.com^
+||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
 ||statics.woozooo.com^
 ||stats.wp.com^
@@ -859,10 +876,12 @@
 ||tencent-dtv.m.cn.miaozhen.com^
 ||test.ad.xiaomi.com^
 ||test.e.ad.xiaomi.com^
+||timon.zijieapi.com^
 ||tj.b.qq.com^
 ||tj.video.qq.com^
 ||tk.anythinktech.com^
 ||tk.statisticslinks.com^
+||tm.sigmob.cn^
 ||tmead.y.qq.com^
 ||tmeadcomm.y.qq.com^
 ||tmfmazu-wangka.m.qq.com^
@@ -904,6 +923,7 @@
 ||tracking-adnet.vivo.com.cn^
 ||tracking.miui.com^
 ||tracking.rus.miui.com^
+||tstatic.66mobi.com^
 ||tuiguang.meitu.com^
 ||tvapp.hpplay.cn^
 ||tvuser-ch.cedock.com^
@@ -919,6 +939,7 @@
 ||uedas.qidian.com^
 ||uhabo.com^
 ||ulog-sdk.gifshow.com^
+||ulog-sdk.ksapisrv.com^
 ||ulogjs.gifshow.com^
 ||ulogs.umeng.com^
 ||ulogs.umengcloud.com^
@@ -927,6 +948,7 @@
 ||umini.shujupie.com^
 ||union-mlog.bigda.com^
 ||union-record.oss-cn-zhangjiakou.aliyuncs.com^
+||union.eff.qq.com^
 ||unityads.unity3d.com^
 ||upc.zztfly.com^
 ||update.avlyun.sec.miui.com^
@@ -940,6 +962,7 @@
 ||v.110route.cn^
 ||v.adintl.cn^
 ||v.adx.hubcloud.com.cn^
+||v.gdt.qq.com^
 ||v1-ad.video.yximgs.com^
 ||v11-reading-ad.qznovelvod.com^
 ||v13-reading-ad.qznovelvod.com^
@@ -951,6 +974,7 @@
 ||v2mi.gdt.qq.com^
 ||v3-ad.video.yximgs.com^
 ||v3.gdt.qq.com^
+||v3mi.gdt.qq.com^
 ||v5-bd-daily-reading-ad.qznovelvod.com^
 ||v5-reading-ad.qznovelvod.com^
 ||v5-se-sjy-daily-reading-ad.qznovelvod.com^
