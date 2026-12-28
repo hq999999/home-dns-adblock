@@ -1,7 +1,7 @@
 # Home DNS Adblock — AdGuard DNS 全量（精确 + 上游）/ full list
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: fc349bdf51903d60
-# 规则条数: 1041 = 精确 85 + 上游 961（去重后）
+# 规则指纹: 27d95d3a4aca84ad
+# 规则条数: 1037 = 精确 81 + 上游 961（去重后）
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 这是给「只想订阅一条」的人用的全量列表。
@@ -276,7 +276,6 @@
 ||auction.unityads.unity3d.com^
 ||audid-api.taobao.com^
 ||audid.umeng.com^
-||aweme.snssdk.com^
 ||b1-data.ads.heytapmobi.com^
 ||badjs.weixinbridge.com^
 ||baichuan-sdk.alicdn.com^
@@ -490,7 +489,6 @@
 ||image-ad.sm.cn^
 ||image.hpplay.cn^
 ||images.outbrainimg.com^
-||imapi-oth.zijieapi.com^
 ||imdns.hpplay.cn^
 ||img-c.heytapimage.com^
 ||img-x.jd.com^
@@ -601,7 +599,6 @@
 ||m.atm.youku.com^
 ||m.shenshiads.com^
 ||m1.ad.10010.com^
-||ma.zijieapi.com^
 ||mapi.m.jd.com^
 ||masdkv6.3g.qq.com^
 ||mazu.m.qq.com^
@@ -875,7 +872,6 @@
 ||tencent-dtv.m.cn.miaozhen.com^
 ||test.ad.xiaomi.com^
 ||test.e.ad.xiaomi.com^
-||timon.zijieapi.com^
 ||tj.b.qq.com^
 ||tj.video.qq.com^
 ||tk.anythinktech.com^
