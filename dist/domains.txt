@@ -1,7 +1,7 @@
 # Home DNS Adblock — 纯域名列表 / domain list
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 12941bd34eb329eb    （内容不变时此值不变，重复生成结果完全一致）
-# 规则条数: 86
+# 规则指纹: c24ad7156397f647    （内容不变时此值不变，重复生成结果完全一致）
+# 规则条数: 77
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 本列表针对国内 App（抖音/番茄小说/红果短剧/小红书/高德等）的
@@ -21,36 +21,28 @@ apd-pcdnwxlogin.teg.tencent-cloud.net
 api-access.pangolin-sdk-toutiao.com
 api-access.pangolin-sdk-toutiao1.com
 api.iegadp.qq.com
+api3-normal-lq.fqnovel.com
+api5-normal-lq.fqnovel.com
 apm-native.xiaohongshu.com
-applog.zijieapi.com
-aweme.snssdk.com
 cnlogs.umeng.com
 comfylink.com
-content-open.douyin.com
 dig.bdurl.net
 dns.alidns.com
 doh.pub
 errnewlog.umeng.com
-feedback-c.zijieapi.com
-i-lq.snssdk.com
-imapi-oth.zijieapi.com
 jomoxc.com
 l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com
-lf-normal-gr-sourcecdn.bytegecko.com
-lf-sourcecdn-tos.bytegecko.com
 lng.xiaohongshu.com
 log-api.pangolin-sdk-toutiao.com
 log3-applog-lf.fqnovel.com
 log5-applog-hl.fqnovel.com
 log5-applog-lf.fqnovel.com
-ma.zijieapi.com
 minigame3-normal-hl.zijieapi.com
 minigame3-normal-lf.zijieapi.com
 minigame3-normal-lq.zijieapi.com
 minigame5-normal-hl.zijieapi.com
 minigame5-normal-lf.zijieapi.com
 minigame5-normal-lq.zijieapi.com
-mon.toutiaocloud.com
 mon11-misc-hl.fqnovel.com
 mon11-misc-lf.fqnovel.com
 mon3-misc-lf.fqnovel.com
@@ -71,7 +63,6 @@ rtlog5-applog-hl.fqnovel.com
 rtlog5-applog-lf.fqnovel.com
 sf3-ttcdn-tos.pstatp.com
 spider-tracker.xiaohongshu.com
-timon.zijieapi.com
 tnc0-aliec2.zijieapi.com
 tnc0-alisc1.zijieapi.com
 tnc3-aliec2.zijieapi.com

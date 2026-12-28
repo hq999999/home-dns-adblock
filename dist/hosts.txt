@@ -1,7 +1,7 @@
 # Home DNS Adblock — hosts 格式 / hosts format
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 12941bd34eb329eb    （内容不变时此值不变，重复生成结果完全一致）
-# 规则条数: 86
+# 规则指纹: c24ad7156397f647    （内容不变时此值不变，重复生成结果完全一致）
+# 规则条数: 77
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 本列表针对国内 App（抖音/番茄小说/红果短剧/小红书/高德等）的
@@ -21,36 +21,28 @@
 0.0.0.0 api-access.pangolin-sdk-toutiao.com
 0.0.0.0 api-access.pangolin-sdk-toutiao1.com
 0.0.0.0 api.iegadp.qq.com
+0.0.0.0 api3-normal-lq.fqnovel.com
+0.0.0.0 api5-normal-lq.fqnovel.com
 0.0.0.0 apm-native.xiaohongshu.com
-0.0.0.0 applog.zijieapi.com
-0.0.0.0 aweme.snssdk.com
 0.0.0.0 cnlogs.umeng.com
 0.0.0.0 comfylink.com
-0.0.0.0 content-open.douyin.com
 0.0.0.0 dig.bdurl.net
 0.0.0.0 dns.alidns.com
 0.0.0.0 doh.pub
 0.0.0.0 errnewlog.umeng.com
-0.0.0.0 feedback-c.zijieapi.com
-0.0.0.0 i-lq.snssdk.com
-0.0.0.0 imapi-oth.zijieapi.com
 0.0.0.0 jomoxc.com
 0.0.0.0 l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com
-0.0.0.0 lf-normal-gr-sourcecdn.bytegecko.com
-0.0.0.0 lf-sourcecdn-tos.bytegecko.com
 0.0.0.0 lng.xiaohongshu.com
 0.0.0.0 log-api.pangolin-sdk-toutiao.com
 0.0.0.0 log3-applog-lf.fqnovel.com
 0.0.0.0 log5-applog-hl.fqnovel.com
 0.0.0.0 log5-applog-lf.fqnovel.com
-0.0.0.0 ma.zijieapi.com
 0.0.0.0 minigame3-normal-hl.zijieapi.com
 0.0.0.0 minigame3-normal-lf.zijieapi.com
 0.0.0.0 minigame3-normal-lq.zijieapi.com
 0.0.0.0 minigame5-normal-hl.zijieapi.com
 0.0.0.0 minigame5-normal-lf.zijieapi.com
 0.0.0.0 minigame5-normal-lq.zijieapi.com
-0.0.0.0 mon.toutiaocloud.com
 0.0.0.0 mon11-misc-hl.fqnovel.com
 0.0.0.0 mon11-misc-lf.fqnovel.com
 0.0.0.0 mon3-misc-lf.fqnovel.com
@@ -71,7 +63,6 @@
 0.0.0.0 rtlog5-applog-lf.fqnovel.com
 0.0.0.0 sf3-ttcdn-tos.pstatp.com
 0.0.0.0 spider-tracker.xiaohongshu.com
-0.0.0.0 timon.zijieapi.com
 0.0.0.0 tnc0-aliec2.zijieapi.com
 0.0.0.0 tnc0-alisc1.zijieapi.com
 0.0.0.0 tnc3-aliec2.zijieapi.com

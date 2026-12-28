@@ -1,7 +1,7 @@
 # Home DNS Adblock — Clash / Surge / Mihomo 规则（贴进 rules: 段）
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 12941bd34eb329eb    （内容不变时此值不变，重复生成结果完全一致）
-# 规则条数: 86
+# 规则指纹: c24ad7156397f647    （内容不变时此值不变，重复生成结果完全一致）
+# 规则条数: 77
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 本列表针对国内 App（抖音/番茄小说/红果短剧/小红书/高德等）的
@@ -21,36 +21,28 @@ DOMAIN-SUFFIX,apd-pcdnwxlogin.teg.tencent-cloud.net,REJECT
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao.com,REJECT
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao1.com,REJECT
 DOMAIN-SUFFIX,api.iegadp.qq.com,REJECT
+DOMAIN-SUFFIX,api3-normal-lq.fqnovel.com,REJECT
+DOMAIN-SUFFIX,api5-normal-lq.fqnovel.com,REJECT
 DOMAIN-SUFFIX,apm-native.xiaohongshu.com,REJECT
-DOMAIN-SUFFIX,applog.zijieapi.com,REJECT
-DOMAIN-SUFFIX,aweme.snssdk.com,REJECT
 DOMAIN-SUFFIX,cnlogs.umeng.com,REJECT
 DOMAIN-SUFFIX,comfylink.com,REJECT
-DOMAIN-SUFFIX,content-open.douyin.com,REJECT
 DOMAIN-SUFFIX,dig.bdurl.net,REJECT
 DOMAIN-SUFFIX,dns.alidns.com,REJECT
 DOMAIN-SUFFIX,doh.pub,REJECT
 DOMAIN-SUFFIX,errnewlog.umeng.com,REJECT
-DOMAIN-SUFFIX,feedback-c.zijieapi.com,REJECT
-DOMAIN-SUFFIX,i-lq.snssdk.com,REJECT
-DOMAIN-SUFFIX,imapi-oth.zijieapi.com,REJECT
 DOMAIN-SUFFIX,jomoxc.com,REJECT
 DOMAIN-SUFFIX,l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com,REJECT
-DOMAIN-SUFFIX,lf-normal-gr-sourcecdn.bytegecko.com,REJECT
-DOMAIN-SUFFIX,lf-sourcecdn-tos.bytegecko.com,REJECT
 DOMAIN-SUFFIX,lng.xiaohongshu.com,REJECT
 DOMAIN-SUFFIX,log-api.pangolin-sdk-toutiao.com,REJECT
 DOMAIN-SUFFIX,log3-applog-lf.fqnovel.com,REJECT
 DOMAIN-SUFFIX,log5-applog-hl.fqnovel.com,REJECT
 DOMAIN-SUFFIX,log5-applog-lf.fqnovel.com,REJECT
-DOMAIN-SUFFIX,ma.zijieapi.com,REJECT
 DOMAIN-SUFFIX,minigame3-normal-hl.zijieapi.com,REJECT
 DOMAIN-SUFFIX,minigame3-normal-lf.zijieapi.com,REJECT
 DOMAIN-SUFFIX,minigame3-normal-lq.zijieapi.com,REJECT
 DOMAIN-SUFFIX,minigame5-normal-hl.zijieapi.com,REJECT
 DOMAIN-SUFFIX,minigame5-normal-lf.zijieapi.com,REJECT
 DOMAIN-SUFFIX,minigame5-normal-lq.zijieapi.com,REJECT
-DOMAIN-SUFFIX,mon.toutiaocloud.com,REJECT
 DOMAIN-SUFFIX,mon11-misc-hl.fqnovel.com,REJECT
 DOMAIN-SUFFIX,mon11-misc-lf.fqnovel.com,REJECT
 DOMAIN-SUFFIX,mon3-misc-lf.fqnovel.com,REJECT
@@ -71,7 +63,6 @@ DOMAIN-SUFFIX,rtlog5-applog-hl.fqnovel.com,REJECT
 DOMAIN-SUFFIX,rtlog5-applog-lf.fqnovel.com,REJECT
 DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com,REJECT
 DOMAIN-SUFFIX,spider-tracker.xiaohongshu.com,REJECT
-DOMAIN-SUFFIX,timon.zijieapi.com,REJECT
 DOMAIN-SUFFIX,tnc0-aliec2.zijieapi.com,REJECT
 DOMAIN-SUFFIX,tnc0-alisc1.zijieapi.com,REJECT
 DOMAIN-SUFFIX,tnc3-aliec2.zijieapi.com,REJECT
