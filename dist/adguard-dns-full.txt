@@ -1,7 +1,7 @@
 # Home DNS Adblock — AdGuard DNS 全量（精确 + 上游）/ full list
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 2e5a3b2c6ed67216
-# 规则条数: 1032 = 精确 75 + 上游 962（去重后）
+# 规则指纹: 69ffb82f463ac81c
+# 规则条数: 1042 = 精确 86 + 上游 961（去重后）
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 这是给「只想订阅一条」的人用的全量列表。
@@ -276,6 +276,7 @@
 ||auction.unityads.unity3d.com^
 ||audid-api.taobao.com^
 ||audid.umeng.com^
+||aweme.snssdk.com^
 ||b1-data.ads.heytapmobi.com^
 ||badjs.weixinbridge.com^
 ||baichuan-sdk.alicdn.com^
@@ -356,6 +357,7 @@
 ||config.chsmarttv.com^
 ||config.inmobi.com^
 ||config.unityads.unity3d.com^
+||content-open.douyin.com^
 ||cpc-service-square.aiclk.com^
 ||cpro.baidustatic.com^
 ||crash2.zhihu.com^
@@ -412,6 +414,7 @@
 ||fancyapi.com^
 ||fclog.baidu.com^
 ||feed-image.baidu.com^
+||feedback-c.zijieapi.com^
 ||file.daihuo.qq.com^
 ||firebaselogging-pa.googleapis.com^
 ||flurry.com^
@@ -476,6 +479,7 @@
 ||hybrid.miniapp.taobao.com^
 ||hye.comp.360os.com^
 ||hyt.comp.360os.com^
+||i-lq.snssdk.com^
 ||i.l-new.inmobicdn.net^
 ||i.l.inmobicdn.net^
 ||iad.g.163.com^
@@ -487,6 +491,7 @@
 ||image-ad.sm.cn^
 ||image.hpplay.cn^
 ||images.outbrainimg.com^
+||imapi-oth.zijieapi.com^
 ||imdns.hpplay.cn^
 ||img-c.heytapimage.com^
 ||img-x.jd.com^
@@ -529,6 +534,8 @@
 ||launcher.smart-tv.cn^
 ||launcherimg.smart-tv.cn^
 ||lf-event-manager.oceanengine.com^
+||lf-normal-gr-sourcecdn.bytegecko.com^
+||lf-sourcecdn-tos.bytegecko.com^
 ||lf3-ad-union-sdk.pglstatp-toutiao.com^
 ||lf6-ad-union-sdk.pglstatp-toutiao.com^
 ||lftxali.fancyapi.com^
@@ -595,6 +602,7 @@
 ||m.atm.youku.com^
 ||m.shenshiads.com^
 ||m1.ad.10010.com^
+||ma.zijieapi.com^
 ||mapi.m.jd.com^
 ||masdkv6.3g.qq.com^
 ||mazu.m.qq.com^
@@ -628,6 +636,7 @@
 ||mobilead.kuwo.cn^
 ||mobilelog.kugou.com^
 ||mobilelog.upqzfile.com^
+||mon.toutiaocloud.com^
 ||mon11-misc-hl.fqnovel.com^
 ||mon11-misc-lf.fqnovel.com^
 ||mon3-misc-lf.fqnovel.com^
@@ -867,6 +876,7 @@
 ||tencent-dtv.m.cn.miaozhen.com^
 ||test.ad.xiaomi.com^
 ||test.e.ad.xiaomi.com^
+||timon.zijieapi.com^
 ||tj.b.qq.com^
 ||tj.video.qq.com^
 ||tk.anythinktech.com^
