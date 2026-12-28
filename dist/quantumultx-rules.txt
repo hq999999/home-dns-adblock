@@ -1,7 +1,7 @@
 # Home DNS Adblock — Quantumult X / Loon 规则（贴进 [filter_local] 段）
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 8efda89b537cf7ba    （内容不变时此值不变，重复生成结果完全一致）
-# 规则条数: 81
+# 规则指纹: 784f7e6ac2d04765    （内容不变时此值不变，重复生成结果完全一致）
+# 规则条数: 79
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 本列表针对国内 App（抖音/番茄小说/红果短剧/小红书/高德等）的
@@ -22,7 +22,6 @@ host-suffix, api-access.pangolin-sdk-toutiao.com, reject
 host-suffix, api-access.pangolin-sdk-toutiao1.com, reject
 host-suffix, api.iegadp.qq.com, reject
 host-suffix, apm-native.xiaohongshu.com, reject
-host-suffix, applog.zijieapi.com, reject
 host-suffix, cnlogs.umeng.com, reject
 host-suffix, comfylink.com, reject
 host-suffix, dig.bdurl.net, reject
@@ -34,7 +33,6 @@ host-suffix, i-lq.snssdk.com, reject
 host-suffix, jomoxc.com, reject
 host-suffix, l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com, reject
 host-suffix, lf-normal-gr-sourcecdn.bytegecko.com, reject
-host-suffix, lf-sourcecdn-tos.bytegecko.com, reject
 host-suffix, lng.xiaohongshu.com, reject
 host-suffix, log-api.pangolin-sdk-toutiao.com, reject
 host-suffix, log3-applog-lf.fqnovel.com, reject

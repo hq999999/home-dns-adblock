@@ -246,6 +246,7 @@ appcfg.v.qq.com
 applog-perf.uc.cn
 applog.lc.quark.cn
 applog.uc.cn
+applog.zijieapi.com
 applovin.com
 aqyad.com
 aspect-upush.umeng.com

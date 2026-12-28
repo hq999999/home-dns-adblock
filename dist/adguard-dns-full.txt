@@ -1,7 +1,7 @@
 # Home DNS Adblock — AdGuard DNS 全量（精确 + 上游）/ full list
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 27d95d3a4aca84ad
-# 规则条数: 1037 = 精确 81 + 上游 961（去重后）
+# 规则指纹: f66a97bfd26b821d
+# 规则条数: 1036 = 精确 79 + 上游 962（去重后）
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 这是给「只想订阅一条」的人用的全量列表。
@@ -532,7 +532,6 @@
 ||launcherimg.smart-tv.cn^
 ||lf-event-manager.oceanengine.com^
 ||lf-normal-gr-sourcecdn.bytegecko.com^
-||lf-sourcecdn-tos.bytegecko.com^
 ||lf3-ad-union-sdk.pglstatp-toutiao.com^
 ||lf6-ad-union-sdk.pglstatp-toutiao.com^
 ||lftxali.fancyapi.com^

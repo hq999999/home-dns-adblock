@@ -1,7 +1,7 @@
 # Home DNS Adblock — Clash / Surge / Mihomo 规则（贴进 rules: 段）
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 8efda89b537cf7ba    （内容不变时此值不变，重复生成结果完全一致）
-# 规则条数: 81
+# 规则指纹: 784f7e6ac2d04765    （内容不变时此值不变，重复生成结果完全一致）
+# 规则条数: 79
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 本列表针对国内 App（抖音/番茄小说/红果短剧/小红书/高德等）的
@@ -22,7 +22,6 @@ DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao.com,REJECT
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao1.com,REJECT
 DOMAIN-SUFFIX,api.iegadp.qq.com,REJECT
 DOMAIN-SUFFIX,apm-native.xiaohongshu.com,REJECT
-DOMAIN-SUFFIX,applog.zijieapi.com,REJECT
 DOMAIN-SUFFIX,cnlogs.umeng.com,REJECT
 DOMAIN-SUFFIX,comfylink.com,REJECT
 DOMAIN-SUFFIX,dig.bdurl.net,REJECT
@@ -34,7 +33,6 @@ DOMAIN-SUFFIX,i-lq.snssdk.com,REJECT
 DOMAIN-SUFFIX,jomoxc.com,REJECT
 DOMAIN-SUFFIX,l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com,REJECT
 DOMAIN-SUFFIX,lf-normal-gr-sourcecdn.bytegecko.com,REJECT
-DOMAIN-SUFFIX,lf-sourcecdn-tos.bytegecko.com,REJECT
 DOMAIN-SUFFIX,lng.xiaohongshu.com,REJECT
 DOMAIN-SUFFIX,log-api.pangolin-sdk-toutiao.com,REJECT
 DOMAIN-SUFFIX,log3-applog-lf.fqnovel.com,REJECT
