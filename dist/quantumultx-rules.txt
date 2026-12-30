@@ -1,7 +1,7 @@
 # Home DNS Adblock — Quantumult X / Loon 规则（贴进 [filter_local] 段）
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: c24ad7156397f647    （内容不变时此值不变，重复生成结果完全一致）
-# 规则条数: 77
+# 规则指纹: 3dcc1ad24155dbc6    （内容不变时此值不变，重复生成结果完全一致）
+# 规则条数: 78
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 本列表针对国内 App（抖音/番茄小说/红果短剧/小红书/高德等）的
@@ -45,6 +45,7 @@ host-suffix, minigame5-normal-lf.zijieapi.com, reject
 host-suffix, minigame5-normal-lq.zijieapi.com, reject
 host-suffix, mon11-misc-hl.fqnovel.com, reject
 host-suffix, mon11-misc-lf.fqnovel.com, reject
+host-suffix, mon11-misc-lq.fqnovel.com, reject
 host-suffix, mon3-misc-lf.fqnovel.com, reject
 host-suffix, msync-im1-vip6-std.easemob.com, reject
 host-suffix, ndcpp.com, reject
