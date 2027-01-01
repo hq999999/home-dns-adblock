@@ -1,7 +1,7 @@
 # Home DNS Adblock — AdGuard DNS 全量（精确 + 上游）/ full list
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: a2798af3510e47fd
-# 规则条数: 1064 = 精确 78 + 上游 991（去重后）
+# 规则指纹: baa58adab10a5f67
+# 规则条数: 1078 = 精确 97 + 上游 986（去重后）
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 这是给「只想订阅一条」的人用的全量列表。
@@ -23,6 +23,7 @@
 ||ad-cmp.hismarttv.com^
 ||ad-download.hismarttv.com^
 ||ad-files.4pyun.com^
+||ad-incentive.ximalaya.com^
 ||ad-scope.com^
 ||ad-scope.com.cn^
 ||ad-sdk-config.youdao.com^
@@ -125,6 +126,7 @@
 ||ads3-normal-hl.zijieapi.com^
 ||ads3-normal-lf.zijieapi.com^
 ||ads3-normal-lq.zijieapi.com^
+||ads3-normal-lq.zijieapi.com.queniuiq.com^
 ||ads3-normal.zijieapi.com^
 ||ads5-normal-hl.zijieapi.com^
 ||ads5-normal-lf.zijieapi.com^
@@ -333,6 +335,7 @@
 ||cdn.hpplay.com.cn^
 ||cdn.iads.unitychina.cn^
 ||cdn.liftoff-creatives.io^
+||cdn.wwads.cn^
 ||cdn.ynuf.aliapp.org^
 ||ce3e75d5-ipv6.jpush.cn^
 ||ce3e75d5.jpush.cn^
@@ -384,6 +387,7 @@
 ||dc.sigmob.cn^
 ||de.ad.gameley.com^
 ||de.tynt.com^
+||df.tanx.com.gds.alibabadns.com^
 ||diagnosis.ad.xiaomi.com^
 ||dig.bdurl.net^
 ||dlogs.bwton.com^
@@ -539,6 +543,9 @@
 ||launcher.smart-tv.cn^
 ||launcherimg.smart-tv.cn^
 ||lf-event-manager.oceanengine.com^
+||lf-leads-fe-scm.bytecdn.com^
+||lf-leads-fe-scm.bytecdn.com.230b2a2545cfa773.queniubg.com^
+||lf-leads-fe-scm.bytecdn.com.bytedns3.com^
 ||lf3-ad-union-sdk.pglstatp-toutiao.com^
 ||lf6-ad-union-sdk.pglstatp-toutiao.com^
 ||lftxali.fancyapi.com^
@@ -660,6 +667,7 @@
 ||mssdk.zijieapi.com^
 ||msync-im1-vip6-std.easemob.com^
 ||mtj.baidu.com^
+||muf.app-ads-services.com^
 ||nadvideo2.baidu.com^
 ||ndcpp.com^
 ||newvoice.chiq5.smart-tv.cn^
@@ -669,6 +677,8 @@
 ||nsclick.baidu.com^
 ||o-sdk.mediation.unity3d.com^
 ||o2o.api.xiaomi.com^
+||odf.app-ads-services.com^
+||odm.app-ads-services.com^
 ||offerwall.yandex.net^
 ||ogads-pa.clients6.google.com^
 ||omgmta.play.aiseet.atianqi.com^
@@ -884,6 +894,7 @@
 ||t7z.cupid.ptqy.gitv.tv^
 ||tagtic.cn^
 ||tangram.e.qq.com^
+||tao.ad.cn.sz.ad.tengine.ingress.alibabacorp.com.gds.alibabadns.com^
 ||target.ads.jihuoniao.com^
 ||tdc.qq.com^
 ||tdsdk.cpatrk.net^
@@ -999,6 +1010,8 @@
 ||v5-se-sjy-daily-reading-ad.qznovelvod.com^
 ||v6-reading-ad.qznovelvod.com^
 ||v9-reading-ad.qznovelvod.com^
+||v95-se-zjwztc-reading-ad.qznovelvod.com^
+||v95-ynkmtc-reading-ad.qznovelvod.com^
 ||v96-reading-ad.qznovelvod.com^
 ||vd6.l.qq.com^
 ||vi.l.qq.com^
@@ -1040,6 +1053,7 @@
 ||wuchuyun.com^
 ||wv.inner-active.mobi^
 ||wwads.cn^
+||www.app-ads-services.com^
 ||wxa.wxs.qq.com^
 ||wxaintpcos.wxqcloud.qq.com.cn^
 ||wximg.wxs.qq.com^

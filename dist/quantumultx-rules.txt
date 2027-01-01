@@ -1,18 +1,22 @@
 # Home DNS Adblock — Quantumult X / Loon 规则（贴进 [filter_local] 段）
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 3dcc1ad24155dbc6    （内容不变时此值不变，重复生成结果完全一致）
-# 规则条数: 78
+# 规则指纹: 0bd529015629618c    （内容不变时此值不变，重复生成结果完全一致）
+# 规则条数: 97
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 本列表针对国内 App（抖音/番茄小说/红果短剧/小红书/高德等）的
 #       广告、埋点、统计域名，从真实设备 DNS 查询日志中提取。
 #       不含通用/国外广告域名 —— 那部分请另配 EasyList / anti-AD 等。
 host-suffix, activity-ag.awemeughun.com, reject
+host-suffix, ad-incentive.ximalaya.com, reject
+host-suffix, ad.cyapi.cn, reject
 host-suffix, ad.toutiao.com, reject
+host-suffix, adashx.m.taobao.com, reject
 host-suffix, ads-vp5.xhscdn.com, reject
 host-suffix, ads3-normal-hl.zijieapi.com, reject
 host-suffix, ads3-normal-lf.zijieapi.com, reject
 host-suffix, ads3-normal-lq.zijieapi.com, reject
+host-suffix, ads3-normal-lq.zijieapi.com.queniuiq.com, reject
 host-suffix, ads5-normal-hl.zijieapi.com, reject
 host-suffix, ads5-normal-lf.zijieapi.com, reject
 host-suffix, ads5-normal-lq.zijieapi.com, reject
@@ -24,14 +28,20 @@ host-suffix, api.iegadp.qq.com, reject
 host-suffix, api3-normal-lq.fqnovel.com, reject
 host-suffix, api5-normal-lq.fqnovel.com, reject
 host-suffix, apm-native.xiaohongshu.com, reject
+host-suffix, cdn.wwads.cn, reject
 host-suffix, cnlogs.umeng.com, reject
 host-suffix, comfylink.com, reject
+host-suffix, df.tanx.com.gds.alibabadns.com, reject
 host-suffix, dig.bdurl.net, reject
 host-suffix, dns.alidns.com, reject
 host-suffix, doh.pub, reject
 host-suffix, errnewlog.umeng.com, reject
+host-suffix, h-adashx.ut.taobao.com, reject
 host-suffix, jomoxc.com, reject
 host-suffix, l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com, reject
+host-suffix, lf-leads-fe-scm.bytecdn.com, reject
+host-suffix, lf-leads-fe-scm.bytecdn.com.230b2a2545cfa773.queniubg.com, reject
+host-suffix, lf-leads-fe-scm.bytecdn.com.bytedns3.com, reject
 host-suffix, lng.xiaohongshu.com, reject
 host-suffix, log-api.pangolin-sdk-toutiao.com, reject
 host-suffix, log3-applog-lf.fqnovel.com, reject
@@ -48,7 +58,11 @@ host-suffix, mon11-misc-lf.fqnovel.com, reject
 host-suffix, mon11-misc-lq.fqnovel.com, reject
 host-suffix, mon3-misc-lf.fqnovel.com, reject
 host-suffix, msync-im1-vip6-std.easemob.com, reject
+host-suffix, muf.app-ads-services.com, reject
 host-suffix, ndcpp.com, reject
+host-suffix, odf.app-ads-services.com, reject
+host-suffix, odm.app-ads-services.com, reject
+host-suffix, optimus-ads.amap.com, reject
 host-suffix, ossnt-errlog.umeng.com, reject
 host-suffix, p3-ad-sign.byteimg.com, reject
 host-suffix, p6-ad-sign.byteimg.com, reject
@@ -64,6 +78,7 @@ host-suffix, rtlog5-applog-hl.fqnovel.com, reject
 host-suffix, rtlog5-applog-lf.fqnovel.com, reject
 host-suffix, sf3-ttcdn-tos.pstatp.com, reject
 host-suffix, spider-tracker.xiaohongshu.com, reject
+host-suffix, tao.ad.cn.sz.ad.tengine.ingress.alibabacorp.com.gds.alibabadns.com, reject
 host-suffix, tnc0-aliec2.zijieapi.com, reject
 host-suffix, tnc0-alisc1.zijieapi.com, reject
 host-suffix, tnc3-aliec2.zijieapi.com, reject
@@ -78,10 +93,14 @@ host-suffix, v5-reading-ad.qznovelvod.com, reject
 host-suffix, v5-se-sjy-daily-reading-ad.qznovelvod.com, reject
 host-suffix, v6-reading-ad.qznovelvod.com, reject
 host-suffix, v9-reading-ad.qznovelvod.com, reject
+host-suffix, v95-se-zjwztc-reading-ad.qznovelvod.com, reject
+host-suffix, v95-ynkmtc-reading-ad.qznovelvod.com, reject
 host-suffix, v96-reading-ad.qznovelvod.com, reject
 host-suffix, webcast5-open-hl.douyin.com, reject
 host-suffix, webcast5-open-hl.douyin.com.c.dsa.cdnbuild.net, reject
 host-suffix, wmzfylgdsz.com, reject
 host-suffix, wuchuyun.com, reject
+host-suffix, www.app-ads-services.com, reject
 host-suffix, xinqiucc.com, reject
 host-suffix, ydycdn.com, reject
+host-suffix, zeus.ad.xiaomi.com, reject

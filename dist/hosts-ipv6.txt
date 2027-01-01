@@ -1,18 +1,22 @@
 # Home DNS Adblock — hosts IPv6 黑洞（可选，配合 hosts.txt 做双栈）
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 3dcc1ad24155dbc6    （内容不变时此值不变，重复生成结果完全一致）
-# 规则条数: 78
+# 规则指纹: 0bd529015629618c    （内容不变时此值不变，重复生成结果完全一致）
+# 规则条数: 97
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 本列表针对国内 App（抖音/番茄小说/红果短剧/小红书/高德等）的
 #       广告、埋点、统计域名，从真实设备 DNS 查询日志中提取。
 #       不含通用/国外广告域名 —— 那部分请另配 EasyList / anti-AD 等。
 :: activity-ag.awemeughun.com
+:: ad-incentive.ximalaya.com
+:: ad.cyapi.cn
 :: ad.toutiao.com
+:: adashx.m.taobao.com
 :: ads-vp5.xhscdn.com
 :: ads3-normal-hl.zijieapi.com
 :: ads3-normal-lf.zijieapi.com
 :: ads3-normal-lq.zijieapi.com
+:: ads3-normal-lq.zijieapi.com.queniuiq.com
 :: ads5-normal-hl.zijieapi.com
 :: ads5-normal-lf.zijieapi.com
 :: ads5-normal-lq.zijieapi.com
@@ -24,14 +28,20 @@
 :: api3-normal-lq.fqnovel.com
 :: api5-normal-lq.fqnovel.com
 :: apm-native.xiaohongshu.com
+:: cdn.wwads.cn
 :: cnlogs.umeng.com
 :: comfylink.com
+:: df.tanx.com.gds.alibabadns.com
 :: dig.bdurl.net
 :: dns.alidns.com
 :: doh.pub
 :: errnewlog.umeng.com
+:: h-adashx.ut.taobao.com
 :: jomoxc.com
 :: l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com
+:: lf-leads-fe-scm.bytecdn.com
+:: lf-leads-fe-scm.bytecdn.com.230b2a2545cfa773.queniubg.com
+:: lf-leads-fe-scm.bytecdn.com.bytedns3.com
 :: lng.xiaohongshu.com
 :: log-api.pangolin-sdk-toutiao.com
 :: log3-applog-lf.fqnovel.com
@@ -48,7 +58,11 @@
 :: mon11-misc-lq.fqnovel.com
 :: mon3-misc-lf.fqnovel.com
 :: msync-im1-vip6-std.easemob.com
+:: muf.app-ads-services.com
 :: ndcpp.com
+:: odf.app-ads-services.com
+:: odm.app-ads-services.com
+:: optimus-ads.amap.com
 :: ossnt-errlog.umeng.com
 :: p3-ad-sign.byteimg.com
 :: p6-ad-sign.byteimg.com
@@ -64,6 +78,7 @@
 :: rtlog5-applog-lf.fqnovel.com
 :: sf3-ttcdn-tos.pstatp.com
 :: spider-tracker.xiaohongshu.com
+:: tao.ad.cn.sz.ad.tengine.ingress.alibabacorp.com.gds.alibabadns.com
 :: tnc0-aliec2.zijieapi.com
 :: tnc0-alisc1.zijieapi.com
 :: tnc3-aliec2.zijieapi.com
@@ -78,10 +93,14 @@
 :: v5-se-sjy-daily-reading-ad.qznovelvod.com
 :: v6-reading-ad.qznovelvod.com
 :: v9-reading-ad.qznovelvod.com
+:: v95-se-zjwztc-reading-ad.qznovelvod.com
+:: v95-ynkmtc-reading-ad.qznovelvod.com
 :: v96-reading-ad.qznovelvod.com
 :: webcast5-open-hl.douyin.com
 :: webcast5-open-hl.douyin.com.c.dsa.cdnbuild.net
 :: wmzfylgdsz.com
 :: wuchuyun.com
+:: www.app-ads-services.com
 :: xinqiucc.com
 :: ydycdn.com
+:: zeus.ad.xiaomi.com

@@ -1,18 +1,22 @@
 # Home DNS Adblock — hosts 格式 / hosts format
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 3dcc1ad24155dbc6    （内容不变时此值不变，重复生成结果完全一致）
-# 规则条数: 78
+# 规则指纹: 0bd529015629618c    （内容不变时此值不变，重复生成结果完全一致）
+# 规则条数: 97
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 本列表针对国内 App（抖音/番茄小说/红果短剧/小红书/高德等）的
 #       广告、埋点、统计域名，从真实设备 DNS 查询日志中提取。
 #       不含通用/国外广告域名 —— 那部分请另配 EasyList / anti-AD 等。
 0.0.0.0 activity-ag.awemeughun.com
+0.0.0.0 ad-incentive.ximalaya.com
+0.0.0.0 ad.cyapi.cn
 0.0.0.0 ad.toutiao.com
+0.0.0.0 adashx.m.taobao.com
 0.0.0.0 ads-vp5.xhscdn.com
 0.0.0.0 ads3-normal-hl.zijieapi.com
 0.0.0.0 ads3-normal-lf.zijieapi.com
 0.0.0.0 ads3-normal-lq.zijieapi.com
+0.0.0.0 ads3-normal-lq.zijieapi.com.queniuiq.com
 0.0.0.0 ads5-normal-hl.zijieapi.com
 0.0.0.0 ads5-normal-lf.zijieapi.com
 0.0.0.0 ads5-normal-lq.zijieapi.com
@@ -24,14 +28,20 @@
 0.0.0.0 api3-normal-lq.fqnovel.com
 0.0.0.0 api5-normal-lq.fqnovel.com
 0.0.0.0 apm-native.xiaohongshu.com
+0.0.0.0 cdn.wwads.cn
 0.0.0.0 cnlogs.umeng.com
 0.0.0.0 comfylink.com
+0.0.0.0 df.tanx.com.gds.alibabadns.com
 0.0.0.0 dig.bdurl.net
 0.0.0.0 dns.alidns.com
 0.0.0.0 doh.pub
 0.0.0.0 errnewlog.umeng.com
+0.0.0.0 h-adashx.ut.taobao.com
 0.0.0.0 jomoxc.com
 0.0.0.0 l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com
+0.0.0.0 lf-leads-fe-scm.bytecdn.com
+0.0.0.0 lf-leads-fe-scm.bytecdn.com.230b2a2545cfa773.queniubg.com
+0.0.0.0 lf-leads-fe-scm.bytecdn.com.bytedns3.com
 0.0.0.0 lng.xiaohongshu.com
 0.0.0.0 log-api.pangolin-sdk-toutiao.com
 0.0.0.0 log3-applog-lf.fqnovel.com
@@ -48,7 +58,11 @@
 0.0.0.0 mon11-misc-lq.fqnovel.com
 0.0.0.0 mon3-misc-lf.fqnovel.com
 0.0.0.0 msync-im1-vip6-std.easemob.com
+0.0.0.0 muf.app-ads-services.com
 0.0.0.0 ndcpp.com
+0.0.0.0 odf.app-ads-services.com
+0.0.0.0 odm.app-ads-services.com
+0.0.0.0 optimus-ads.amap.com
 0.0.0.0 ossnt-errlog.umeng.com
 0.0.0.0 p3-ad-sign.byteimg.com
 0.0.0.0 p6-ad-sign.byteimg.com
@@ -64,6 +78,7 @@
 0.0.0.0 rtlog5-applog-lf.fqnovel.com
 0.0.0.0 sf3-ttcdn-tos.pstatp.com
 0.0.0.0 spider-tracker.xiaohongshu.com
+0.0.0.0 tao.ad.cn.sz.ad.tengine.ingress.alibabacorp.com.gds.alibabadns.com
 0.0.0.0 tnc0-aliec2.zijieapi.com
 0.0.0.0 tnc0-alisc1.zijieapi.com
 0.0.0.0 tnc3-aliec2.zijieapi.com
@@ -78,10 +93,14 @@
 0.0.0.0 v5-se-sjy-daily-reading-ad.qznovelvod.com
 0.0.0.0 v6-reading-ad.qznovelvod.com
 0.0.0.0 v9-reading-ad.qznovelvod.com
+0.0.0.0 v95-se-zjwztc-reading-ad.qznovelvod.com
+0.0.0.0 v95-ynkmtc-reading-ad.qznovelvod.com
 0.0.0.0 v96-reading-ad.qznovelvod.com
 0.0.0.0 webcast5-open-hl.douyin.com
 0.0.0.0 webcast5-open-hl.douyin.com.c.dsa.cdnbuild.net
 0.0.0.0 wmzfylgdsz.com
 0.0.0.0 wuchuyun.com
+0.0.0.0 www.app-ads-services.com
 0.0.0.0 xinqiucc.com
 0.0.0.0 ydycdn.com
+0.0.0.0 zeus.ad.xiaomi.com
