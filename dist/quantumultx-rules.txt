@@ -1,7 +1,7 @@
 # Home DNS Adblock — Quantumult X / Loon 规则（贴进 [filter_local] 段）
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 0bd529015629618c    （内容不变时此值不变，重复生成结果完全一致）
-# 规则条数: 97
+# 规则指纹: 62f69e7c20fee0f5    （内容不变时此值不变，重复生成结果完全一致）
+# 规则条数: 100
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 本列表针对国内 App（抖音/番茄小说/红果短剧/小红书/高德等）的
@@ -36,6 +36,7 @@ host-suffix, dig.bdurl.net, reject
 host-suffix, dns.alidns.com, reject
 host-suffix, doh.pub, reject
 host-suffix, errnewlog.umeng.com, reject
+host-suffix, gecko5-lq.zijieapi.com, reject
 host-suffix, h-adashx.ut.taobao.com, reject
 host-suffix, jomoxc.com, reject
 host-suffix, l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com, reject
@@ -53,6 +54,7 @@ host-suffix, minigame3-normal-lq.zijieapi.com, reject
 host-suffix, minigame5-normal-hl.zijieapi.com, reject
 host-suffix, minigame5-normal-lf.zijieapi.com, reject
 host-suffix, minigame5-normal-lq.zijieapi.com, reject
+host-suffix, mon0-misc-lf.amemv.com, reject
 host-suffix, mon11-misc-hl.fqnovel.com, reject
 host-suffix, mon11-misc-lf.fqnovel.com, reject
 host-suffix, mon11-misc-lq.fqnovel.com, reject
@@ -70,6 +72,7 @@ host-suffix, p9-ad-sign.byteimg.com, reject
 host-suffix, pangle.io, reject
 host-suffix, pangolin-sdk-toutiao.com, reject
 host-suffix, pglstatp-toutiao.com, reject
+host-suffix, polaris5-normal-lq.zijieapi.com, reject
 host-suffix, praisewindow.ugsdk.cn, reject
 host-suffix, qrstuvwxyzab.com, reject
 host-suffix, rtlog3-applog-hl.fqnovel.com, reject

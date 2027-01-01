@@ -1,7 +1,7 @@
 # Home DNS Adblock — AdGuard DNS 全量（精确 + 上游）/ full list
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: baa58adab10a5f67
-# 规则条数: 1078 = 精确 97 + 上游 986（去重后）
+# 规则指纹: 9e05aa8924def2dd
+# 规则条数: 1081 = 精确 100 + 上游 986（去重后）
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 这是给「只想订阅一条」的人用的全量列表。
@@ -440,6 +440,7 @@
 ||g2.ganjing.world^
 ||game.loveota.com^
 ||gdfp.gifshow.com^
+||gecko5-lq.zijieapi.com^
 ||geo.yahoo.com^
 ||getui.cn^
 ||ggx.cmvideo.cn^
@@ -645,6 +646,7 @@
 ||mobilead.kuwo.cn^
 ||mobilelog.kugou.com^
 ||mobilelog.upqzfile.com^
+||mon0-misc-lf.amemv.com^
 ||mon11-misc-hl.fqnovel.com^
 ||mon11-misc-lf.fqnovel.com^
 ||mon11-misc-lq.fqnovel.com^
@@ -738,6 +740,7 @@
 ||pl.cp31.ott.cibntv.net^
 ||plbslog.umeng.com^
 ||pms.mb.qq.com^
+||polaris5-normal-lq.zijieapi.com^
 ||policy.video.ptqy.gitv.tv^
 ||pos.baidu.com^
 ||praisewindow.ugsdk.cn^
