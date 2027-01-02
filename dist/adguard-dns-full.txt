@@ -1,7 +1,7 @@
 # Home DNS Adblock — AdGuard DNS 全量（精确 + 上游）/ full list
 # 由 export_lists.py 生成 — 请勿手工编辑
-# 规则指纹: 9e05aa8924def2dd
-# 规则条数: 1081 = 精确 100 + 上游 986（去重后）
+# 规则指纹: 3fdee03a32a605d2
+# 规则条数: 1083 = 精确 102 + 上游 986（去重后）
 # 项目: https://github.com/abclq/home-dns-adblock
 #
 # 说明: 这是给「只想订阅一条」的人用的全量列表。
@@ -408,6 +408,7 @@
 ||dyp2p-hw.douyucdn.cn^
 ||e.ad.xiaomi.com^
 ||eclick.baidu.com^
+||ecom3-normal-lq.ecombdapi.com^
 ||edge.ads.twitch.tv^
 ||ef-dongfeng.tanx.com^
 ||engine.dcad01.com^
@@ -1010,6 +1011,7 @@
 ||v3mi.gdt.qq.com^
 ||v5-bd-daily-reading-ad.qznovelvod.com^
 ||v5-reading-ad.qznovelvod.com^
+||v5-se-jltc-reading-ad.qznovelvod.com^
 ||v5-se-sjy-daily-reading-ad.qznovelvod.com^
 ||v6-reading-ad.qznovelvod.com^
 ||v9-reading-ad.qznovelvod.com^
